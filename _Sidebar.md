@@ -1,1 +1,0 @@
-*for personal using*
